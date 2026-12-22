@@ -77,8 +77,7 @@ unset _PYENV_CACHED_VERSION_NAME
 nonexistent_versions=()
 PYENV_COMMAND_PATH=
 
-# An empty argument would make pyenv-prefix resolve the selected versions again.
-for version in ${versions[@]+"${versions[@]}"} ${system:+"$system"}; do
+for version in ${versions[@]+"${versions[@]}"} $system; do
   version_path=
   if [ "$version" = "system" ]; then
     PROGRAM="$(echo "$PYENV_COMMAND" | tr a-z- A-Z_ | sed 's/[^A-Z0-9_]/_/g')"
