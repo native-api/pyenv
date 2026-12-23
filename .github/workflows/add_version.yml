@@ -12,7 +12,6 @@ permissions:
 
 jobs:
   check:
-    if: github.repository_owner == 'pyenv'
     runs-on: ubuntu-slim
     permissions:
       contents: read
